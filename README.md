@@ -9,7 +9,7 @@
 | 原始碼 | 本 repo `src/main.cpp` |
 
 
-![成品：CO₂ 1062 ppm 觸發 OPEN WINDOW 警示](images/hero.jpg)
+![成品：CO₂ 1062 ppm 觸發 OPEN WINDOW 警示](01_finished_open_window_alert.jpg)
 
 ---
 
