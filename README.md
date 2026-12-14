@@ -8,7 +8,6 @@
 | 開發平台 | ESP32-S3（Arduino framework）、VS Code ＋ PlatformIO |
 | 原始碼 | 本 repo `src/main.cpp` |
 
-> 說明：標示 📷 的地方請補上實機照片；標示 ✏️ 的地方請填入自己的實測數值或心得。
 
 ![成品：CO₂ 1062 ppm 觸發 OPEN WINDOW 警示](images/hero.jpg)
 
